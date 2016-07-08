@@ -1,13 +1,15 @@
-# Toolchain para desarrollar sobre la placa STM32F4 Discovery en Windows
+# STM32F4Discovery Board
 
-Vamos a usar los siguiente:
+Comentarios sobre como instalar y configurar un entorno de desarrollo para programar esta placa usando el ide CoIDE
+Vamos a necesitar el siguiente software:
 
 * Placa STM32F4 Discovery
 * Windows 10
 * CoIde
 * ARM Toolchain
+* ST-Link
 
-## Pasos 
+## Pasos a seguir para la instalación
 
 ### 1. Instalamos el Toolchain de ARM
 
