@@ -17,9 +17,9 @@ Descargar el instalador desde: https://launchpad.net/gcc-arm-embedded/
 
 El instalador se llama: gcc-arm-none-eabi-5_4-2016q2-20160622-win32.exe
 
-### 2. Descargar CoIde
+### 2. Descargar CoIDE
 
-Descargar CoIDE desde: http://www.coocox.org/software/coide.php e instalarlo
+Descargar CoIDE desde: http://www.coocox.org/software/coide.php e instalarlo. Por algún motivo la página te hace desacargar una versión beta por default que anda muy mal. Descargar la versión release que funciona que es la 1.7.8
 
 ### 3. Instalar el software ST-Link
 
